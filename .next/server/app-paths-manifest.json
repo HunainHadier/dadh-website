@@ -1,0 +1,9 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/home/page": "app/home/page.js",
+  "/(innerpage)/page": "app/(innerpage)/page.js",
+  "/(innerpage)/service/page": "app/(innerpage)/service/page.js",
+  "/(innerpage)/about/page": "app/(innerpage)/about/page.js",
+  "/(innerpage)/contact/page": "app/(innerpage)/contact/page.js"
+}
